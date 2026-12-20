@@ -12,3 +12,4 @@
 - [`xvladqt/faker-lorem-flickr`](https://github.com/xvladxtremal/Faker-LoremFlickr): Generate images using [loremflickr.com](http://loremflickr.com/)
 - [`zenstruck/foundry`](https://github.com/zenstruck/foundry): Fixtures/object generator for Symfony that uses Faker as a data generator.
 - [`jonpurvis/faker-stripe`](https://github.com/JonPurvis/faker-stripe): Generates fake, but structurally correct IDs for Stripe API resources.
+- [`paymos/fakerphp-paymos`](https://github.com/Paymos-labs/fakerphp-paymos): Generates structurally valid test fixtures, signed HMAC-SHA256 webhooks, and API payloads for [Paymos](https://paymos.io/).
